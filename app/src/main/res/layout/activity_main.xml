@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student Focus Blocker"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Inactive"
+        android:textSize="16sp"
+        android:layout_marginBottom="28dp" />
+
+    <Button
+        android:id="@+id/btnPermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Enable Accessibility Permission"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnTest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Mode (2 Minutes)"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn25Min"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pomodoro Study (25 Minutes)"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn50Min"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Deep Study (50 Minutes)"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn120Min"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Exam Mode (2 Hours)" />
+
+</LinearLayout>
